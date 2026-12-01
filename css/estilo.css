@@ -1,0 +1,135 @@
+/*
+VOICE: energético y cercano, de profe de deporte que enseña haciendo.
+IDEA: una pista de atletismo cruzada con un mapa de orientación: calles, curvas de nivel y balizas.
+PICTURE: escena SVG con las calles curvas de la pista, curvas de nivel y una baliza naranja y blanca.
+COLOUR and TYPE: rojo tartán dominante, verde parque de apoyo, naranja baliza como acento; Barlow Condensed + Barlow.
+LAYOUT: cabecera con menú, banda roja a sangre con título y escena, tarjetas de acceso, pie en verde.
+*/
+:root{
+  color-scheme:light dark;
+  --bg:light-dark(#fbfaf6,#12181d);
+  --ink:light-dark(#17212b,#eef1f3);
+  --soft:light-dark(#55616c,#a9b4bd);
+  --card:light-dark(#ffffff,#1b242b);
+  --line:light-dark(#e3e0d8,#2c3740);
+  --tartan:#c9432a;
+  --tartan-d:light-dark(#a8361f,#e0634a);
+  --parque:light-dark(#1f5e46,#2d7a5c);
+  --baliza:#ff7a1a;
+}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Barlow",system-ui,sans-serif;overflow-x:clip}
+img,svg{max-width:100%;display:block}
+a{color:var(--tartan-d);text-underline-offset:3px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--baliza);outline-offset:3px;border-radius:4px}
+h1,h2,h3{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:700;line-height:1.05;text-wrap:balance;margin:0 0 .4em}
+h1{font-size:clamp(38px,6vw,56px)}
+h2{font-size:clamp(28px,3.6vw,36px)}
+h3{font-size:22px}
+p{margin:0 0 1em;max-width:68ch}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+
+/* Cabecera */
+.top{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:6px 24px;padding:10px max(5vw,16px)}
+.logo{font-family:"Barlow Condensed",sans-serif;font-weight:700;font-size:24px;color:var(--ink);text-decoration:none;display:flex;align-items:center;gap:10px;margin-right:auto}
+.logo svg{width:30px;height:30px}
+.menu{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}
+.menu a{flex:none;color:var(--ink);text-decoration:none;padding:10px 12px;border-radius:8px;font-weight:500;min-height:44px;display:flex;align-items:center}
+.menu a:hover{background:var(--line)}
+.menu a[aria-current=page]{color:var(--tartan-d);box-shadow:inset 0 -3px 0 var(--tartan)}
+
+/* Portada */
+.hero{background:var(--tartan);color:#fff}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(20px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(42px,6.4vw,64px)}
+.hero p{font-size:19px;color:#fff3ee}
+.hero p a{color:#fff}
+.escena{aspect-ratio:6/5;width:100%}
+.pill{display:inline-block;background:#ffffff26;border:1px solid #ffffff55;border-radius:99px;padding:4px 14px;font-weight:600;margin-bottom:14px}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:8px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:10px;font-weight:700;text-decoration:none;background:#fff;color:#8a2a17}
+.btn.ghost{background:transparent;color:#fff;border:2px solid #fff}
+.btn.solid{background:var(--tartan);color:#fff}
+
+/* Cabecera de páginas interiores */
+.pagehead{background:var(--tartan);color:#fff}
+.pagehead p{color:#fff3ee;font-size:19px;margin:0}
+.pagehead a{color:#fff}
+.migas{font-size:15px;margin-bottom:10px;opacity:.9}
+
+/* Tarjetas */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;display:flex;flex-direction:column}
+.card p{color:var(--soft);margin-bottom:14px}
+.card .mas{margin-top:auto;font-weight:700}
+a.card{text-decoration:none;color:var(--ink);transition:transform .2s}
+a.card:hover{transform:translateY(-3px);border-color:var(--tartan)}
+.icono{width:44px;height:44px;margin-bottom:12px}
+.etq{display:inline-block;font-size:14px;font-weight:600;padding:2px 10px;border-radius:99px;background:light-dark(#fdeee9,#3a2521);color:var(--tartan-d);margin-bottom:10px;align-self:flex-start}
+.etq.verde{background:light-dark(#e6f2ec,#1d3329);color:light-dark(#1f5e46,#7fd0aa)}
+.etq.gris{background:var(--line);color:var(--soft)}
+
+/* Avisos */
+.avisos{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+.avisos li{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--baliza);border-radius:10px;padding:14px 18px}
+.avisos time{font-weight:700;white-space:nowrap;color:var(--tartan-d)}
+.avisos p{margin:4px 0 0}
+.nota{font-size:14px;color:var(--soft)}
+
+/* Listas de apuntes */
+.lista{list-style:none;padding:0;margin:0;border-top:1px solid var(--line)}
+.lista li{display:flex;flex-wrap:wrap;gap:4px 16px;justify-content:space-between;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
+.lista span{color:var(--soft)}
+
+/* Navegación por secciones del módulo */
+.secciones{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;margin-bottom:8px}
+.secciones a{flex:none;padding:10px 16px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--ink);text-decoration:none;font-weight:600;min-height:44px;display:flex;align-items:center}
+@media(min-width:900px){.secciones{position:sticky;top:66px;background:var(--bg);padding:10px 0;z-index:2}}
+
+.entrega{background:var(--parque);color:#fff;border-radius:16px;padding:clamp(22px,3vw,36px);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px;align-items:center}
+.entrega p{color:#e3f2ea;margin:0}
+.entrega .btn{color:var(--parque)}
+
+.dos{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.lema{font-family:"Barlow Condensed",sans-serif;font-size:clamp(28px,3.4vw,36px);line-height:1.15;font-weight:600;border-left:6px solid var(--baliza);padding-left:18px;margin:0 0 24px}
+.ficha{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
+.ficha dl{margin:0;display:grid;gap:12px}
+.ficha dt{font-weight:700}
+.ficha dd{margin:0;color:var(--soft)}
+
+/* Trayectoria: cada curso es una calle de la pista */
+.trayecto{background:light-dark(#f3efe6,#161e24);border-top:1px solid var(--line)}
+.linea{list-style:none;margin:28px 0 0;padding:0;position:relative}
+.linea::before{content:"";position:absolute;left:calc(8.5em + 13px);top:8px;bottom:8px;border-left:3px dashed var(--tartan)}
+.linea li{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:36px;padding:0 0 26px;position:relative}
+.linea li::after{content:"";position:absolute;left:calc(8.5em + 6px);top:6px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--tartan)}
+.linea li.ahora::after{background:var(--baliza);border-color:var(--baliza);box-shadow:0 0 0 5px light-dark(#ffe1cc,#4a2a14)}
+.curso{font:700 22px/1.1 "Barlow Condensed",sans-serif;color:var(--tartan-d);white-space:nowrap;text-align:right}
+.linea h3{margin:0 0 2px}
+.linea p{margin:0 0 4px}
+.lugar{color:var(--soft);font-weight:600;font-size:15px}
+@media(max-width:600px){
+  .linea::before{left:6px}
+  .linea li{grid-template-columns:minmax(0,1fr);gap:2px;padding-left:30px}
+  .linea li::after{left:-1px}
+  .curso{text-align:left;font-size:20px}
+}
+
+/* Pie */
+.pie{background:var(--parque);color:#e3f2ea;font-size:15px}
+.pie .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+.pie a{color:#fff}
+
+@media(max-width:760px){
+  .hero .wrap,.dos,.entrega{grid-template-columns:minmax(0,1fr)}
+  .escena{max-width:460px}
+}
+@media(prefers-reduced-motion:no-preference){
+  .bandera{transform-origin:0 100%;animation:ondea 3s ease-in-out infinite}
+  @keyframes ondea{50%{transform:skewY(-4deg)}}
+}

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Javier Romero · Profe</title>
+<meta name="description" content="Web docente de Javier Romero, profesor de Actividades Físico-Deportivas en el CIFP Virgen de Gracia de Puertollano.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Barlow+Condensed:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+
+<!-- ===== CABECERA (igual en todas las páginas) ===== -->
+<header class="top"><div class="wrap">
+  <a class="logo" href="index.html"><svg viewBox="0 0 30 30" aria-hidden="true"><rect x="2" y="2" width="26" height="26" rx="3" fill="#fff" stroke="#c9432a" stroke-width="2"/><path d="M3 27 27 3v24z" fill="#ff7a1a"/></svg>Javier Romero</a>
+  <nav class="menu" aria-label="Principal">
+    <a href="index.html" aria-current="page">Inicio</a>
+    <a href="sobre-mi.html">Sobre mí</a>
+    <a href="modulos.html">Mis módulos</a>
+    <a href="proyectos.html">Proyectos</a>
+    <a href="apps.html">Apps y juegos</a>
+  </nav>
+</div></header>
+
+<main>
+<section class="hero band"><div class="wrap">
+  <div>
+    <span class="pill">CIFP Virgen de Gracia · Puertollano</span>
+    <h1>Aprender moviéndose, enseñar haciendo</h1>
+    <p>Soy Javi, profesor de Actividades Físico-Deportivas. Aquí encontrarás los avisos, apuntes y actividades de cada módulo, las apps que uso en clase y los proyectos que construimos juntos.</p>
+    <div class="btns">
+      <a class="btn" href="modulos.html">Entrar a mi módulo</a>
+      <a class="btn ghost" href="sobre-mi.html">Conóceme</a>
+    </div>
+  </div>
+
+  <!-- Escena: pista de atletismo + curvas de nivel + baliza de orientación -->
+  <svg class="escena" viewBox="0 0 600 500" role="img" aria-label="Calles de una pista de atletismo que se convierten en curvas de nivel de un mapa, con una baliza de orientación">
+    <defs>
+      <radialGradient id="luz" cx="70%" cy="20%" r="80%"><stop offset="0" stop-color="#e86a4f"/><stop offset="1" stop-color="#b5371f"/></radialGradient>
+      <linearGradient id="hierba" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8a63"/><stop offset="1" stop-color="#1f5e46"/></linearGradient>
+      <clipPath id="marco"><rect width="600" height="500" rx="28"/></clipPath>
+    </defs>
+    <g clip-path="url(#marco)">
+      <rect width="600" height="500" fill="url(#luz)"/>
+      <!-- césped central -->
+      <rect x="150" y="150" width="300" height="200" rx="100" fill="url(#hierba)"/>
+      <!-- curvas de nivel sobre el césped -->
+      <g fill="none" stroke="#7fd0aa" stroke-width="2" opacity=".55">
+        <path d="M200 300c30-70 120-90 190-50 40 22 40 60 10 75-50 25-160 30-200-25z"/>
+        <path d="M235 290c25-45 95-55 140-30 28 15 25 40 5 50-38 18-120 18-145-20z"/>
+        <path d="M270 280c18-22 60-25 85-12 15 8 12 22 0 27-25 10-70 8-85-15z"/>
+      </g>
+      <!-- calles de la pista -->
+      <g fill="none" stroke="#fff" stroke-width="3">
+        <rect x="120" y="120" width="360" height="260" rx="130"/>
+        <rect x="90" y="90" width="420" height="320" rx="160" opacity=".85"/>
+        <rect x="60" y="60" width="480" height="380" rx="190" opacity=".7"/>
+        <rect x="30" y="30" width="540" height="440" rx="220" opacity=".5"/>
+      </g>
+      <!-- línea de salida -->
+      <path d="M330 30v90" stroke="#fff" stroke-width="7" stroke-dasharray="7 7"/>
+      <!-- recorrido de orientación -->
+      <path d="M180 410 260 300 380 230 470 120" fill="none" stroke="#ff7a1a" stroke-width="4" stroke-dasharray="2 12" stroke-linecap="round"/>
+      <circle cx="260" cy="300" r="16" fill="none" stroke="#ff7a1a" stroke-width="4"/>
+      <circle cx="380" cy="230" r="16" fill="none" stroke="#ff7a1a" stroke-width="4"/>
+      <path d="M180 395l14 24h-28z" fill="none" stroke="#ff7a1a" stroke-width="4"/>
+      <!-- baliza -->
+      <ellipse cx="478" cy="158" rx="40" ry="9" fill="#000" opacity=".22"/>
+      <rect x="474" y="60" width="7" height="100" rx="3" fill="#f2f2f2"/>
+      <g class="bandera">
+        <rect x="481" y="62" width="58" height="58" fill="#fff"/>
+        <path d="M481 120 539 62v58z" fill="#ff7a1a"/>
+        <path d="M481 62h58v4h-58z" fill="#fff" opacity=".6"/>
+      </g>
+    </g>
+  </svg>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>¿Qué estás buscando?</h2>
+  <div class="grid">
+    <a class="card" href="modulos.html">
+      <svg class="icono" viewBox="0 0 44 44" aria-hidden="true"><rect x="6" y="6" width="32" height="32" rx="6" fill="#c9432a"/><path d="M14 16h16M14 22h16M14 28h10" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg>
+      <h3>Mis módulos</h3>
+      <p>Avisos, apuntes, actividades y entregas de cada módulo.</p>
+      <span class="mas">Ir a los módulos →</span>
+    </a>
+    <a class="card" href="apps.html">
+      <svg class="icono" viewBox="0 0 44 44" aria-hidden="true"><rect x="6" y="6" width="32" height="32" rx="6" fill="#ff7a1a"/><path d="M18 14v16l12-8z" fill="#fff"/></svg>
+      <h3>Apps y juegos</h3>
+      <p>Las herramientas interactivas que uso en clase, listas para abrir.</p>
+      <span class="mas">Abrir apps →</span>
+    </a>
+    <a class="card" href="proyectos.html">
+      <svg class="icono" viewBox="0 0 44 44" aria-hidden="true"><rect x="6" y="6" width="32" height="32" rx="6" fill="#1f5e46"/><path d="M15 31V13l14 5-14 5" fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round"/></svg>
+      <h3>Proyectos</h3>
+      <p>Lo que organizamos y creamos con el alumnado, dentro y fuera del aula.</p>
+      <span class="mas">Ver proyectos →</span>
+    </a>
+  </div>
+</div></section>
+</main>
+
+<!-- ===== PIE (igual en todas las páginas) ===== -->
+<footer class="pie band"><div class="wrap">
+  <span>Javier Romero Rodríguez · Profesor de Actividades Físico-Deportivas</span>
+  <span>CIFP Virgen de Gracia, Puertollano</span>
+</div></footer>
+</body>
+</html>

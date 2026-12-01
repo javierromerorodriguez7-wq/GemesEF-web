@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cronómetro de intervalos</title>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600;700&family=Barlow+Condensed:wght@700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;min-width:0}
+body{margin:0;min-height:100vh;font:17px/1.5 "Barlow",system-ui,sans-serif;background:#17212b;color:#fff;display:flex;flex-direction:column;transition:background .3s}
+body.trabajo{background:#c9432a}body.descanso{background:#1f5e46}body.fin{background:#ff7a1a}
+header{display:flex;justify-content:space-between;align-items:center;padding:12px max(4vw,16px)}
+header a{color:#fff;font-weight:600;min-height:44px;display:flex;align-items:center}
+main{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;padding:16px;text-align:center}
+.fase{font:700 clamp(28px,6vw,48px)/1 "Barlow Condensed",sans-serif;text-transform:none}
+.tiempo{font:700 clamp(96px,26vw,240px)/1 "Barlow Condensed",sans-serif;font-variant-numeric:tabular-nums}
+.serie{font-size:20px;opacity:.9}
+.ajustes{display:flex;flex-wrap:wrap;gap:14px;justify-content:center}
+label{display:flex;flex-direction:column;font-weight:600;font-size:15px;gap:4px}
+input{width:110px;font:inherit;font-size:20px;padding:8px;border-radius:10px;border:0;text-align:center}
+.btns{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
+button{font:700 18px "Barlow",sans-serif;min-height:52px;padding:0 28px;border-radius:12px;border:0;cursor:pointer;background:#fff;color:#17212b}
+button.sec{background:transparent;color:#fff;border:2px solid #fff}
+button:focus-visible,a:focus-visible{outline:3px solid #ffd25a;outline-offset:3px}
+</style>
+</head>
+<body>
+<header><a href="../apps.html">← Apps y juegos</a><span>Cronómetro de intervalos</span></header>
+<main>
+  <div class="fase" id="fase">Prepárate</div>
+  <div class="tiempo" id="tiempo">00:00</div>
+  <div class="serie" id="serie">Configura y pulsa Empezar</div>
+  <div class="ajustes" id="ajustes">
+    <label>Trabajo (s)<input id="t" type="number" min="5" value="40"></label>
+    <label>Descanso (s)<input id="d" type="number" min="0" value="20"></label>
+    <label>Series<input id="s" type="number" min="1" value="8"></label>
+  </div>
+  <div class="btns">
+    <button id="go">Empezar</button>
+    <button id="reset" class="sec">Reiniciar</button>
+  </div>
+</main>
+<script>
+{
+const $=id=>document.getElementById(id);
+let estado=null,timer=null,ctx=null;
+const fmt=n=>String(Math.floor(n/60)).padStart(2,'0')+':'+String(n%60).padStart(2,'0');
+function pitido(f=880,dur=.15){try{ctx=ctx||new AudioContext();const o=ctx.createOscillator(),g=ctx.createGain();o.frequency.value=f;o.connect(g);g.connect(ctx.destination);g.gain.setValueAtTime(.3,ctx.currentTime);o.start();o.stop(ctx.currentTime+dur)}catch(e){}}
+function pinta(){
+  document.body.className=estado.fase;
+  $('fase').textContent={trabajo:'¡Trabajo!',descanso:'Descanso',fin:'¡Terminado!'}[estado.fase];
+  $('tiempo').textContent=fmt(estado.resto);
+  $('serie').textContent=estado.fase==='fin'?'Buen trabajo':'Serie '+estado.serie+' de '+estado.total;
+}
+function tic(){
+  if(!estado.corriendo)return;
+  estado.resto--;
+  if(estado.resto>0&&estado.resto<=3)pitido(660,.1);
+  if(estado.resto<=0){
+    if(estado.fase==='trabajo'&&estado.desc>0&&estado.serie<estado.total){estado.fase='descanso';estado.resto=estado.desc;pitido(520,.4)}
+    else if(estado.serie<estado.total){estado.serie++;estado.fase='trabajo';estado.resto=estado.trab;pitido(990,.4)}
+    else{estado.fase='fin';estado.resto=0;estado.corriendo=false;clearInterval(timer);pitido(990,.8);$('go').textContent='Empezar';$('ajustes').hidden=false}
+  }
+  pinta();
+}
+$('go').addEventListener('click',()=>{
+  if(!estado||estado.fase==='fin'){
+    const trab=Math.max(5,+$('t').value||40),desc=Math.max(0,+$('d').value||0),total=Math.max(1,+$('s').value||1);
+    estado={trab,desc,total,serie:1,fase:'trabajo',resto:trab,corriendo:false};
+    pitido(990,.4);
+  }
+  estado.corriendo=!estado.corriendo;
+  $('go').textContent=estado.corriendo?'Pausa':'Seguir';
+  $('ajustes').hidden=true;
+  clearInterval(timer);
+  if(estado.corriendo)timer=setInterval(tic,1000);
+  pinta();
+});
+$('reset').addEventListener('click',()=>{
+  clearInterval(timer);estado=null;document.body.className='';
+  $('fase').textContent='Prepárate';$('tiempo').textContent='00:00';$('serie').textContent='Configura y pulsa Empezar';
+  $('go').textContent='Empezar';$('ajustes').hidden=false;
+});
+}
+</script>
+</body>
+</html>
