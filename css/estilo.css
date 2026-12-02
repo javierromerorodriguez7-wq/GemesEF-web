@@ -65,6 +65,12 @@ p{margin:0 0 1em;max-width:68ch}
 .pagehead a{color:#fff}
 .migas{font-size:15px;margin-bottom:10px;opacity:.9}
 
+/* Menú de cada profesor (Javi en rojo, Edu en verde) */
+.subnav{background:var(--card);border-bottom:1px solid var(--line)}
+.subnav .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:0 18px;padding:2px max(5vw,16px)}
+.subnav strong{font-family:"Barlow Condensed",sans-serif;font-size:20px}
+.pagehead.parque{background:var(--parque)}
+
 /* Tarjetas */
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:18px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;display:flex;flex-direction:column}
@@ -72,6 +78,7 @@ p{margin:0 0 1em;max-width:68ch}
 .card .mas{margin-top:auto;font-weight:700}
 a.card{text-decoration:none;color:var(--ink);transition:transform .2s}
 a.card:hover{transform:translateY(-3px);border-color:var(--tartan)}
+.persona h3{font-size:28px}
 .icono{width:44px;height:44px;margin-bottom:12px}
 .etq{display:inline-block;font-size:14px;font-weight:600;padding:2px 10px;border-radius:99px;background:light-dark(#fdeee9,#3a2521);color:var(--tartan-d);margin-bottom:10px;align-self:flex-start}
 .etq.verde{background:light-dark(#e6f2ec,#1d3329);color:light-dark(#1f5e46,#7fd0aa)}

@@ -1,30 +1,10 @@
-# Web docente de Javier Romero
+# GemesEF · Web de Javi y Edu Romero
 
-Web estática (HTML + CSS) pensada para publicarse gratis con GitHub Pages.
+Web docente de dos hermanos gemelos, profesores de Educación Física en Puertollano.
+Publicada en **https://gemesef.es** con GitHub Pages.
 
-## Estructura
+- `javi/`: espacio de Javi Romero (CIFP Virgen de Gracia): Sobre mí y Mis módulos.
+- `edu/`: espacio de Edu Romero (IES Fray Andrés): Sobre mí y Mis cursos.
+- `proyectos.html` y `apps.html`: compartidos.
 
-| Archivo | Qué es |
-|---|---|
-| `index.html` | Portada |
-| `sobre-mi.html` | Presentación y forma de enseñar |
-| `modulos.html` | Listado de ciclos y módulos |
-| `modulo-1123.html` | Página modelo de un módulo: avisos, apuntes, actividades y entregas |
-| `proyectos.html` | Proyectos con el alumnado |
-| `apps.html` | Listado de apps y juegos |
-| `apps/` | Una app por archivo `.html` (ej.: `cronometro.html`) |
-| `apuntes/` | Aquí van los PDF de los apuntes |
-| `css/estilo.css` | Colores y estilos de toda la web |
-
-## Tareas habituales
-
-- **Publicar un aviso**: abre la página del módulo, copia un bloque `<li> ... </li>` de la sección AVISOS y pégalo el primero.
-- **Subir apuntes**: sube el PDF a `apuntes/` y en la página del módulo cambia `href="#"` por `href="apuntes/nombre.pdf"`.
-- **Nuevo módulo**: duplica `modulo-1123.html` con otro nombre y añade su tarjeta en `modulos.html`.
-- **Nueva app**: guarda el `.html` en `apps/` y añade su tarjeta en `apps.html`.
-
-Los comentarios `<!-- ... -->` dentro de cada página indican dónde tocar.
-
-## Entregas del alumnado
-
-Las entregas enlazan a la plataforma del centro (EducamosCLM). La web no guarda archivos ni datos del alumnado.
+Las normas de trabajo, la estructura y el estilo están en **CLAUDE.md**. Léelas antes de cambiar nada, y pide a Claude que las siga.
