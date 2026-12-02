@@ -44,12 +44,15 @@ p{margin:0 0 1em;max-width:68ch}
 .menu a[aria-current=page]{color:var(--tartan-d);box-shadow:inset 0 -3px 0 var(--tartan)}
 
 /* Portada */
-.hero{background:var(--tartan);color:#fff}
+.hero{background:var(--tartan);color:#fff;overflow:hidden}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(20px,4vw,56px);align-items:center}
 .hero h1{font-size:clamp(42px,6.4vw,64px)}
 .hero p{font-size:19px;color:#fff3ee}
 .hero p a{color:#fff}
 .escena{aspect-ratio:6/5;width:100%}
+.avatar{margin:0 0 calc(-1*clamp(28px,4vw,64px));align-self:end;position:relative;display:grid;place-items:center}
+.avatar::before{content:"";position:absolute;width:78%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 38% 32%,#fff6f2 0,#f8c9bc 55%,#e98b72 100%);box-shadow:0 0 0 14px #ffffff1f,0 0 0 30px #ffffff12}
+.avatar img{position:relative;width:100%;max-width:540px;height:auto;filter:drop-shadow(0 18px 22px #5a1a0e55)}
 .pill{display:inline-block;background:#ffffff26;border:1px solid #ffffff55;border-radius:99px;padding:4px 14px;font-weight:600;margin-bottom:14px}
 .btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:8px}
 .btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:10px;font-weight:700;text-decoration:none;background:#fff;color:#8a2a17}
@@ -128,6 +131,7 @@ a.card:hover{transform:translateY(-3px);border-color:var(--tartan)}
 @media(max-width:760px){
   .hero .wrap,.dos,.entrega{grid-template-columns:minmax(0,1fr)}
   .escena{max-width:460px}
+  .avatar img{max-width:400px}
 }
 @media(prefers-reduced-motion:no-preference){
   .bandera{transform-origin:0 100%;animation:ondea 3s ease-in-out infinite}

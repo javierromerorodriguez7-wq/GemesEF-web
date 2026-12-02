@@ -36,47 +36,10 @@
     </div>
   </div>
 
-  <!-- Escena: pista de atletismo + curvas de nivel + baliza de orientación -->
-  <svg class="escena" viewBox="0 0 600 500" role="img" aria-label="Calles de una pista de atletismo que se convierten en curvas de nivel de un mapa, con una baliza de orientación">
-    <defs>
-      <radialGradient id="luz" cx="70%" cy="20%" r="80%"><stop offset="0" stop-color="#e86a4f"/><stop offset="1" stop-color="#b5371f"/></radialGradient>
-      <linearGradient id="hierba" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8a63"/><stop offset="1" stop-color="#1f5e46"/></linearGradient>
-      <clipPath id="marco"><rect width="600" height="500" rx="28"/></clipPath>
-    </defs>
-    <g clip-path="url(#marco)">
-      <rect width="600" height="500" fill="url(#luz)"/>
-      <!-- césped central -->
-      <rect x="150" y="150" width="300" height="200" rx="100" fill="url(#hierba)"/>
-      <!-- curvas de nivel sobre el césped -->
-      <g fill="none" stroke="#7fd0aa" stroke-width="2" opacity=".55">
-        <path d="M200 300c30-70 120-90 190-50 40 22 40 60 10 75-50 25-160 30-200-25z"/>
-        <path d="M235 290c25-45 95-55 140-30 28 15 25 40 5 50-38 18-120 18-145-20z"/>
-        <path d="M270 280c18-22 60-25 85-12 15 8 12 22 0 27-25 10-70 8-85-15z"/>
-      </g>
-      <!-- calles de la pista -->
-      <g fill="none" stroke="#fff" stroke-width="3">
-        <rect x="120" y="120" width="360" height="260" rx="130"/>
-        <rect x="90" y="90" width="420" height="320" rx="160" opacity=".85"/>
-        <rect x="60" y="60" width="480" height="380" rx="190" opacity=".7"/>
-        <rect x="30" y="30" width="540" height="440" rx="220" opacity=".5"/>
-      </g>
-      <!-- línea de salida -->
-      <path d="M330 30v90" stroke="#fff" stroke-width="7" stroke-dasharray="7 7"/>
-      <!-- recorrido de orientación -->
-      <path d="M180 410 260 300 380 230 470 120" fill="none" stroke="#ff7a1a" stroke-width="4" stroke-dasharray="2 12" stroke-linecap="round"/>
-      <circle cx="260" cy="300" r="16" fill="none" stroke="#ff7a1a" stroke-width="4"/>
-      <circle cx="380" cy="230" r="16" fill="none" stroke="#ff7a1a" stroke-width="4"/>
-      <path d="M180 395l14 24h-28z" fill="none" stroke="#ff7a1a" stroke-width="4"/>
-      <!-- baliza -->
-      <ellipse cx="478" cy="158" rx="40" ry="9" fill="#000" opacity=".22"/>
-      <rect x="474" y="60" width="7" height="100" rx="3" fill="#f2f2f2"/>
-      <g class="bandera">
-        <rect x="481" y="62" width="58" height="58" fill="#fff"/>
-        <path d="M481 120 539 62v58z" fill="#ff7a1a"/>
-        <path d="M481 62h58v4h-58z" fill="#fff" opacity=".6"/>
-      </g>
-    </g>
-  </svg>
+  <!-- Imagen de portada: para cambiarla, sustituye img/avatar-padel.webp -->
+  <figure class="avatar">
+    <img src="img/avatar-padel.webp" width="900" height="863" alt="Ilustración de Javi golpeando una pelota con una pala de pádel">
+  </figure>
 </div></section>
 
 <section class="band"><div class="wrap">
