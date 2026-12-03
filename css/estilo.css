@@ -63,6 +63,12 @@ p{margin:0 0 1em;max-width:68ch}
 .pagehead{background:var(--tartan);color:#fff}
 .pagehead p{color:#fff3ee;font-size:19px;margin:0}
 .pagehead a{color:#fff}
+/* Cabecera interior con avatar al lado del título (Sobre mí) */
+.pagehead.con-avatar{overflow:hidden;padding-bottom:0}
+.pagehead.con-avatar .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,320px);gap:clamp(16px,4vw,48px);align-items:center}
+.pagehead.con-avatar .wrap>div{padding-bottom:clamp(28px,4vw,64px)}
+.pagehead.con-avatar .avatar{margin:0}
+.pagehead.con-avatar .avatar img{max-width:320px}
 .migas{font-size:15px;margin-bottom:10px;opacity:.9}
 
 /* Menú de cada profesor (Javi en rojo, Edu en verde) */
@@ -139,6 +145,8 @@ a.card:hover{transform:translateY(-3px);border-color:var(--tartan)}
   .hero .wrap,.dos,.entrega{grid-template-columns:minmax(0,1fr)}
   .escena{max-width:460px}
   .avatar img{max-width:400px}
+  .pagehead.con-avatar .wrap{grid-template-columns:minmax(0,1fr) 150px;gap:12px}
+  .pagehead.con-avatar .avatar img{max-width:150px}
 }
 @media(prefers-reduced-motion:no-preference){
   .bandera{transform-origin:0 100%;animation:ondea 3s ease-in-out infinite}
