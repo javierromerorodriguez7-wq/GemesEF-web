@@ -4,19 +4,20 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>GemesEF · Javi y Edu Romero</title>
-<meta name="description" content="Web de Javi y Edu Romero, hermanos gemelos y profesores de Educación Física en Puertollano.">
+<meta name="description" content="Javi y Edu Romero, hermanos gemelos y profesores de Educación Física en Puertollano. Aulas, recursos y proyectos del alumnado.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Barlow+Condensed:wght@600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&amp;family=Barlow+Condensed:wght@600;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/estilo.css?v=2">
+<link rel="stylesheet" href="recursos.css?v=1">
 </head>
-<body>
-
-<!-- ===== CABECERA (igual en todas las páginas) ===== -->
+<body class="gemes">
+<a class="salto" href="#contenido">Saltar al contenido</a>
 <header class="top"><div class="wrap">
   <a class="logo" href="index.html"><svg viewBox="0 0 30 30" aria-hidden="true"><rect x="2" y="2" width="26" height="26" rx="3" fill="#fff" stroke="#c9432a" stroke-width="2"/><path d="M3 27 27 3v24z" fill="#ff7a1a"/></svg>GemesEF</a>
   <nav class="menu" aria-label="Principal">
     <a href="index.html" aria-current="page">Inicio</a>
+    <a href="recursos.html">Recursos</a>
     <a href="javi/index.html">Javi</a>
     <a href="edu/index.html">Edu</a>
     <a href="proyectos.html">Proyectos</a>
@@ -24,64 +25,86 @@
   </nav>
 </div></header>
 
-<main>
-<section class="hero band"><div class="wrap">
-  <div>
-    <span class="pill">Dos gemelos · Una misma pasión</span>
-    <h1>Aprender moviéndose, enseñar haciendo</h1>
-    <p>Somos Javi y Edu, hermanos gemelos y profesores de Educación Física en Puertollano. Compartimos profesión, pádel y las ganas de que el alumnado aprenda en movimiento.</p>
-    <div class="btns">
-      <a class="btn" href="javi/modulos.html">Soy alumno de Javi</a>
-      <a class="btn" href="edu/cursos.html">Soy alumno de Edu</a>
+<main id="contenido">
+<section class="gem-hero band" aria-labelledby="lema">
+  <div class="wrap gem-hero-layout">
+    <div class="gem-intro">
+      <p class="gem-ceja">Javi y Edu Romero · Puertollano</p>
+      <h1 id="lema">Aprender moviéndose,<br> <em>enseñar haciendo.</em></h1>
+      <p>Somos hermanos gemelos y profes de Educación Física. Aquí reunimos nuestras aulas, los recursos que usamos en clase y los proyectos que hacemos con el alumnado.</p>
+      <form class="gem-buscador" action="recursos.html" method="get" role="search" aria-label="Biblioteca GemesEF">
+        <label for="buscar-inicio">¿Qué quieres encontrar?</label>
+        <div class="gem-buscar-fila">
+          <input id="buscar-inicio" name="q" type="search" maxlength="100" placeholder="Orientación, pickleball, cooperación…">
+          <button class="gem-boton" type="submit">Buscar recursos</button>
+        </div>
+      </form>
+      <ul class="gem-temas" aria-label="Temas destacados">
+        <li><a href="recursos.html?tema=ocio">Ocio y orientación</a></li>
+        <li><a href="recursos.html?tema=dinamizacion">Dinámicas de grupo</a></li>
+        <li><a href="recursos.html?tema=implementos">Deportes de implementos</a></li>
+      </ul>
+    </div>
+    <figure class="gem-pista">
+      <img src="img/avatar-padel.webp" width="900" height="863" alt="Ilustración de uno de los gemelos Romero golpeando una pelota de pádel" fetchpriority="high">
+    </figure>
+  </div>
+</section>
+
+<section class="band gem-aulas" aria-labelledby="aulas">
+  <div class="wrap">
+    <h2 id="aulas">Entra en tu aula</h2>
+    <div class="gem-aulas-grid">
+      <article class="gem-aula gem-aula-javi">
+        <div class="gem-aula-texto">
+          <p class="gem-ceja">Formación Profesional · CIFP Virgen de Gracia</p>
+          <h3>Javi Romero</h3>
+          <p>Ocio y Tiempo Libre, Dinamización Grupal y Actividades Físico-Deportivas de Implementos.</p>
+        </div>
+        <div class="gem-aula-links">
+          <a class="gem-boton" href="javi/modulos.html">Ver módulos de FP</a>
+          <a href="javi/index.html">Sobre Javi</a>
+        </div>
+      </article>
+      <article class="gem-aula gem-aula-edu">
+        <div class="gem-aula-texto">
+          <p class="gem-ceja">ESO · IES Fray Andrés</p>
+          <h3>Edu Romero</h3>
+          <p>Educación Física para el alumnado de 1.º, 3.º y 4.º de ESO.</p>
+        </div>
+        <div class="gem-aula-links">
+          <a class="gem-boton" href="edu/cursos.html">Ver cursos de ESO</a>
+          <a href="edu/index.html">Sobre Edu</a>
+        </div>
+      </article>
     </div>
   </div>
+</section>
 
-  <!-- Imagen de portada: para cambiarla, sustituye img/avatar-padel.webp -->
-  <figure class="avatar">
-    <img src="img/avatar-padel.webp" width="900" height="863" alt="Ilustración de uno de los gemelos Romero golpeando una pelota de pádel">
-  </figure>
-</div></section>
-
-<!-- ===== QUIÉNES SOMOS: una tarjeta por profesor ===== -->
-<section class="band"><div class="wrap">
-  <h2>Quiénes somos</h2>
-  <div class="grid">
-    <a class="card persona" href="javi/index.html">
-      <span class="etq">CIFP Virgen de Gracia</span>
-      <h3>Javi Romero</h3>
-      <p>Profesor de Actividades Físico-Deportivas en Formación Profesional y coordinador de actividades complementarias y extracurriculares.</p>
-      <span class="mas">Sobre mí y mis módulos →</span>
-    </a>
-    <a class="card persona" href="edu/index.html">
-      <span class="etq verde">IES Fray Andrés</span>
-      <h3>Edu Romero</h3>
-      <p>Profesor de Educación Física en el IES Fray Andrés de Puertollano, con alumnado de 1º, 3º y 4º de ESO.</p>
-      <span class="mas">Sobre mí y mis cursos →</span>
-    </a>
+<section class="band gem-destacados" aria-labelledby="destacados">
+  <div class="wrap">
+    <h2 id="destacados">Para tu próxima clase</h2>
+    <div class="gem-fichas-grid">
+      <article class="gem-ficha">
+        <p class="gem-tipo">Biblioteca</p>
+        <h3><a href="recursos.html">Actividades y apuntes</a></h3>
+        <p>Encuentra sesiones, fichas y materiales para preparar tus prácticas.</p>
+      </article>
+      <article class="gem-ficha">
+        <p class="gem-tipo">En el aula</p>
+        <h3><a href="apps.html">Apps y juegos</a></h3>
+        <p>Abre el cronómetro de intervalos y las herramientas que usamos en clase.</p>
+      </article>
+      <article class="gem-ficha">
+        <p class="gem-tipo">Fuera del aula</p>
+        <h3><a href="proyectos.html">Proyectos del alumnado</a></h3>
+        <p>Descubre cómo organizamos la carrera de orientación del Pozo Norte, en Puertollano.</p>
+      </article>
+    </div>
   </div>
-</div></section>
-
-<!-- ===== LO QUE COMPARTIMOS ===== -->
-<section class="band" style="padding-top:0"><div class="wrap">
-  <h2>Lo que compartimos</h2>
-  <div class="grid">
-    <a class="card" href="proyectos.html">
-      <svg class="icono" viewBox="0 0 44 44" aria-hidden="true"><rect x="6" y="6" width="32" height="32" rx="6" fill="#1f5e46"/><path d="M15 31V13l14 5-14 5" fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round"/></svg>
-      <h3>Proyectos</h3>
-      <p>Lo que organizamos y creamos con nuestro alumnado, dentro y fuera del aula.</p>
-      <span class="mas">Ver proyectos →</span>
-    </a>
-    <a class="card" href="apps.html">
-      <svg class="icono" viewBox="0 0 44 44" aria-hidden="true"><rect x="6" y="6" width="32" height="32" rx="6" fill="#ff7a1a"/><path d="M18 14v16l12-8z" fill="#fff"/></svg>
-      <h3>Apps y juegos</h3>
-      <p>Las herramientas interactivas que usamos en clase, listas para abrir.</p>
-      <span class="mas">Abrir apps →</span>
-    </a>
-  </div>
-</div></section>
+</section>
 </main>
 
-<!-- ===== PIE (igual en todas las páginas) ===== -->
 <footer class="pie band"><div class="wrap">
   <span>Javi y Edu Romero Rodríguez · Profesores de Educación Física</span>
   <span>Puertollano</span>

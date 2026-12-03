@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Biblioteca GemesEF · Recursos de Educación Física</title>
+<meta name="description" content="Explora las actividades, apuntes, fichas y herramientas para Educación Física de GemesEF.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&amp;family=Barlow+Condensed:wght@600;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilo.css?v=2">
+<link rel="stylesheet" href="recursos.css?v=1">
+<script src="recursos.js" defer></script>
+</head>
+<body class="gemes">
+<a class="salto" href="#contenido">Saltar al contenido</a>
+<header class="top"><div class="wrap">
+  <a class="logo" href="index.html"><svg viewBox="0 0 30 30" aria-hidden="true"><rect x="2" y="2" width="26" height="26" rx="3" fill="#fff" stroke="#c9432a" stroke-width="2"/><path d="M3 27 27 3v24z" fill="#ff7a1a"/></svg>GemesEF</a>
+  <nav class="menu" aria-label="Principal">
+    <a href="index.html">Inicio</a>
+    <a href="recursos.html" aria-current="page">Recursos</a>
+    <a href="javi/index.html">Javi</a>
+    <a href="edu/index.html">Edu</a>
+    <a href="proyectos.html">Proyectos</a>
+    <a href="apps.html">Apps y juegos</a>
+  </nav>
+</div></header>
+
+<main id="contenido">
+<section class="gem-portadilla band" aria-labelledby="titulo-recursos">
+  <div class="wrap">
+    <h1 id="titulo-recursos">Biblioteca GemesEF</h1>
+    <p>Actividades, apuntes, fichas y herramientas que usamos en clase.</p>
+  </div>
+</section>
+
+<section class="band gem-catalogo" aria-label="Catálogo de recursos">
+  <div class="wrap">
+    <form class="gem-filtros" action="recursos.html" method="get" role="search" aria-label="Filtrar recursos" hidden>
+      <div>
+        <label for="buscar-recursos">Buscar por palabra</label>
+        <input id="buscar-recursos" name="q" type="search" maxlength="100" placeholder="Ej. orientación o raqueta">
+      </div>
+      <div>
+        <label for="filtrar-tema">Tema</label>
+        <select id="filtrar-tema" name="tema">
+          <option value="">Todos los temas</option>
+          <option value="ocio">Ocio y orientación</option>
+          <option value="dinamizacion">Dinámicas de grupo</option>
+          <option value="implementos">Deportes de implementos</option>
+          <option value="herramientas">Herramientas</option>
+        </select>
+      </div>
+      <div>
+        <label for="filtrar-tipo">Formato</label>
+        <select id="filtrar-tipo" name="tipo">
+          <option value="">Todos los formatos</option>
+          <option value="actividad">Actividad</option>
+          <option value="apunte">Apuntes</option>
+          <option value="ficha">Ficha PDF</option>
+          <option value="app">App</option>
+          <option value="proyecto">Proyecto</option>
+        </select>
+      </div>
+      <button class="gem-boton gem-boton-secundario" type="reset">Limpiar filtros</button>
+    </form>
+    <p class="gem-resultados" role="status" aria-atomic="true" hidden></p>
+    <div class="gem-fichas-grid" id="lista-recursos">
+    <article class="gem-ficha gem-recurso" data-tema="ocio" data-tipo="ficha" data-palabras="medio natural balizas puertollano carrera mapa brújula">
+      <div class="gem-ficha-meta"><p class="gem-tipo">Ficha PDF</p><p>Ocio y Tiempo Libre</p></div>
+      <h2>Orientación en El Caminillo</h2>
+      <p>Seis minirrecorridos con mapas y controles para practicar la orientación.</p>
+      <a class="gem-ficha-enlace" href="javi/apuntes/ocio-orientacion-recorridos.pdf" aria-label="Abrir los mapas (PDF): Orientación en El Caminillo">Abrir los mapas (PDF)</a>
+    </article>
+    <article class="gem-ficha gem-recurso" data-tema="implementos" data-tipo="actividad" data-palabras="pala raqueta red deportes iniciación">
+      <div class="gem-ficha-meta"><p class="gem-tipo">Actividad</p><p>Implementos</p></div>
+      <h2>Pickleball en tres sesiones</h2>
+      <p>De los primeros peloteos a la toma de decisiones en dobles.</p>
+      <a class="gem-ficha-enlace" href="javi/apuntes/implementos-pickleball.html" aria-label="Ver las sesiones: Pickleball en tres sesiones">Ver las sesiones</a>
+    </article>
+    <article class="gem-ficha gem-recurso" data-tema="dinamizacion" data-tipo="actividad" data-palabras="cooperación comunicación resolución dinámicas">
+      <div class="gem-ficha-meta"><p class="gem-tipo">Actividad</p><p>Dinamización Grupal</p></div>
+      <h2>Retos de lógica en equipo</h2>
+      <p>Dos retos breves para razonar juntos, repartir la palabra y explicar una solución.</p>
+      <a class="gem-ficha-enlace" href="javi/apuntes/dinamizacion-retos-logica.html" aria-label="Abrir los retos: Retos de lógica en equipo">Abrir los retos</a>
+    </article>
+    <article class="gem-ficha gem-recurso" data-tema="ocio" data-tipo="ficha" data-palabras="gincana yincana juegos pruebas retos planificación">
+      <div class="gem-ficha-meta"><p class="gem-tipo">Ficha PDF</p><p>Ocio y Tiempo Libre</p></div>
+      <h2>Diseña una gymkhana</h2>
+      <p>Guion de 2.º de EASD para organizar y dirigir una gymkhana en equipo.</p>
+      <a class="gem-ficha-enlace" href="javi/apuntes/ocio-guion-gymkhana.pdf" aria-label="Abrir el guion (PDF): Diseña una gymkhana">Abrir el guion (PDF)</a>
+    </article>
+    <article class="gem-ficha gem-recurso" data-tema="implementos" data-tipo="actividad" data-palabras="raqueta técnica calentamiento badminton sesión">
+      <div class="gem-ficha-meta"><p class="gem-tipo">Actividad</p><p>Implementos</p></div>
+      <h2>Bádminton · Rompiendo el volante</h2>
+      <p>Prácticas de posición, golpeo y observación entre compañeros.</p>
+      <a class="gem-ficha-enlace" href="javi/apuntes/implementos-badminton.html" aria-label="Abrir la guía: Bádminton · Rompiendo el volante">Abrir la guía</a>
+    </article>
+    <article class="gem-ficha gem-recurso" data-tema="dinamizacion" data-tipo="ficha" data-palabras="cohesión confianza juegos grupo animación">
+      <div class="gem-ficha-meta"><p class="gem-tipo">Ficha PDF</p><p>Dinamización Grupal</p></div>
+      <h2>Repertorio de dinámicas variadas</h2>
+      <p>Propuestas para trabajar el conocimiento, la comunicación y la cooperación en el grupo.</p>
+      <a class="gem-ficha-enlace" href="javi/apuntes/dinamizacion-repertorio.pdf" aria-label="Abrir la ficha (PDF): Repertorio de dinámicas variadas">Abrir la ficha (PDF)</a>
+    </article>
+    <article class="gem-ficha gem-recurso" data-tema="ocio" data-tipo="apunte" data-palabras="tema 1 organización recursos actividades inclusión evaluación">
+      <div class="gem-ficha-meta"><p class="gem-tipo">Apuntes</p><p>Ocio y Tiempo Libre</p></div>
+      <h2>Planifica un proyecto de ocio</h2>
+      <p>Guía para definir objetivos, organizar actividades y evaluar cómo han funcionado.</p>
+      <a class="gem-ficha-enlace" href="javi/apuntes/ocio-planificacion.html" aria-label="Leer la guía: Planifica un proyecto de ocio">Leer la guía</a>
+    </article>
+    <article class="gem-ficha gem-recurso" data-tema="implementos" data-tipo="ficha" data-palabras="minitenis iniciación implemento golpeo">
+      <div class="gem-ficha-meta"><p class="gem-tipo">Ficha PDF</p><p>Implementos</p></div>
+      <h2>Tenis · Familiarización</h2>
+      <p>Juegos con pelota y tareas para empezar a controlar la raqueta.</p>
+      <a class="gem-ficha-enlace" href="javi/apuntes/implementos-tenis-familiarizacion.pdf" aria-label="Abrir la ficha (PDF): Tenis · Familiarización">Abrir la ficha (PDF)</a>
+    </article>
+    <article class="gem-ficha gem-recurso" data-tema="ocio" data-tipo="apunte" data-palabras="tema 2 de jugador a animador adaptación inclusión juegos didáctica">
+      <div class="gem-ficha-meta"><p class="gem-tipo">Apuntes</p><p>Ocio y Tiempo Libre</p></div>
+      <h2>Pedagogía del juego</h2>
+      <p>Preguntas para elegir, adaptar y evaluar un juego desde el papel del animador.</p>
+      <a class="gem-ficha-enlace" href="javi/apuntes/ocio-pedagogia-juego.html" aria-label="Abrir el material: Pedagogía del juego">Abrir el material</a>
+    </article>
+    <article class="gem-ficha gem-recurso" data-tema="dinamizacion" data-tipo="ficha" data-palabras="atención calentamiento coordinación actividades">
+      <div class="gem-ficha-meta"><p class="gem-tipo">Ficha PDF</p><p>Dinamización Grupal</p></div>
+      <h2>Dinámicas de animación y concentración</h2>
+      <p>Juegos breves para trabajar la atención y activar al grupo.</p>
+      <a class="gem-ficha-enlace" href="javi/apuntes/dinamizacion-activacion-concentracion.pdf" aria-label="Abrir la ficha (PDF): Dinámicas de animación y concentración">Abrir la ficha (PDF)</a>
+    </article>
+    <article class="gem-ficha gem-recurso" data-tema="ocio" data-tipo="ficha" data-palabras="disc golf frisbee ficha puntuación medio natural">
+      <div class="gem-ficha-meta"><p class="gem-tipo">Ficha PDF</p><p>Ocio y Tiempo Libre</p></div>
+      <h2>Disco golf · Tarjeta de golpes</h2>
+      <p>Plantilla para anotar los lanzamientos de cada hoyo durante la práctica.</p>
+      <a class="gem-ficha-enlace" href="javi/apuntes/ocio-disc-golf-tarjeta.pdf" aria-label="Abrir la tarjeta (PDF): Disco golf · Tarjeta de golpes">Abrir la tarjeta (PDF)</a>
+    </article>
+    <article class="gem-ficha gem-recurso" data-tema="herramientas" data-tipo="app" data-palabras="temporizador tiempo entrenamiento fitness sesión circuito app">
+      <div class="gem-ficha-meta"><p class="gem-tipo">App</p><p>Herramientas</p></div>
+      <h2>Cronómetro de intervalos</h2>
+      <p>Organiza los tiempos de trabajo y descanso en circuitos o entrenamientos.</p>
+      <a class="gem-ficha-enlace" href="apps/cronometro.html" aria-label="Abrir el cronómetro: Cronómetro de intervalos">Abrir el cronómetro</a>
+    </article>
+    <article class="gem-ficha gem-recurso" data-tema="ocio" data-tipo="proyecto" data-palabras="puertollano mapa carrera medio natural">
+      <div class="gem-ficha-meta"><p class="gem-tipo">Proyecto</p><p>Ocio y Tiempo Libre</p></div>
+      <h2>Carrera de orientación del Pozo Norte</h2>
+      <p>Un proyecto de Animación Sociodeportiva con recorridos, balizas y equipos de organización.</p>
+      <a class="gem-ficha-enlace" href="proyectos.html" aria-label="Ver el proyecto: Carrera de orientación del Pozo Norte">Ver el proyecto</a>
+    </article>
+    </div>
+    <p class="gem-sin-resultados" hidden>Prueba con otra palabra o elimina alguno de los filtros.</p>
+  </div>
+</section>
+</main>
+
+<footer class="pie band"><div class="wrap">
+  <span>Javi y Edu Romero Rodríguez · Profesores de Educación Física</span>
+  <span>Puertollano</span>
+</div></footer>
+</body>
+</html>
