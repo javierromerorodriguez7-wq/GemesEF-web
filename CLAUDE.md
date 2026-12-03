@@ -51,3 +51,4 @@ CNAME               Dominio gemesef.es. No tocar.
 - Todo tiene que verse bien en el móvil: es como entra la mayoría del alumnado.
 - Textos en español, cercanos y claros, dirigidos al alumnado.
 - La web es estática: HTML y CSS, sin herramientas de compilación ni bases de datos.
+- **Si cambias `css/estilo.css`, sube el número de `?v=` en el enlace al CSS de todas las páginas** (por ejemplo de `estilo.css?v=2` a `estilo.css?v=3`). Así los navegadores no siguen usando el estilo antiguo guardado.
